@@ -1,6 +1,6 @@
 # JobLedger privacy policy
 
-**Effective date:** 20 November 2026
+**Effective date:** 1 December 2026
 
 JobLedger is a browser extension for Google Chrome and Microsoft Edge that keeps track of the job applications you make. This policy explains what it handles and where that information goes. In short: **everything stays in your own browser, and nothing is sent to us or anyone else.**
 
@@ -10,6 +10,7 @@ JobLedger stores the following, on your computer only:
 
 - **Applications.** For each job you apply to or save: job title, company, location, salary (when the page shows one), the job's link, the job board, the job description (when the page shows one), the stage (for example Applied or Interview), when it changed, and the status words shown on the board's "my applications" page.
 - **What you add yourself.** Notes, follow-up dates and any changes you make to the details above.
+- **Jobs you start applying to.** When you click Apply on a job page, that job's title, company and description are kept for up to 14 days, so they can be added to the application when it is recorded, for example when the application form finishes in another tab. They are then deleted automatically.
 - **Board visits.** Which supported job boards you have visited, when, whether you appeared to be signed in, and when each was last synced.
 - **Settings.** Your choices in JobLedger's Settings page, and the careers sites you have asked JobLedger to track.
 

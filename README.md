@@ -13,7 +13,7 @@
   <img src="images/promo-marquee-1400x560.png" alt="JobLedger" width="100%">
 </p>
 
-> **Note:** This repository is a showcase. The source code is private.
+> **Note:** This repository is a showcase. The source code is private. Latest version: **1.0.2**.
 
 ---
 
@@ -26,11 +26,13 @@ JobLedger notices when you apply for a job and records it for you: title, compan
 ## Features
 
 - **Automatic tracking.** Apply as usual and the job is recorded. If JobLedger isn't sure you finished applying, it asks.
-- **Status sync.** Statuses such as Viewed, Interview and "Unlikely to progress" are read from your boards and turned into stages. Optional background sync checks every hour in a minimised window.
+- **The job ad, saved for you.** Each job's full description (LinkedIn's "About the job", JobStreet's job ad, Indeed's "Full job description") goes into your notes, with its headings and bullet points, so you can prepare for interviews even after the posting is gone.
+- **Status sync.** Statuses such as Viewed, Interview and "Unlikely to progress" are read from your boards and turned into stages. Optional background sync checks every hour in a minimised window, and each board can be switched on or off.
 - **One-click import** of applications made before installing.
 - **Dashboard** with stage counts, a "Next step" column, filters, and search that tolerates typos.
-- **Side panel per job** with progress, notes, job description and a full change history.
-- **Reminders** to follow up, and quiet applications are marked Ghosted automatically.
+- **Side panel per job** with progress, the next step, notes and history, beside the table without squeezing it.
+- **Details popup** showing everything about a job at once, with Edit and Save.
+- **Reminders** to follow up, combined into one notification a day (or turned off), and quiet applications are marked Ghosted automatically.
 - **Backup, restore and CSV export.**
 - **Light and dark mode.**
 - **Private by design.** Data stays in the browser: no server, no account, no tracking.
@@ -53,12 +55,13 @@ JobLedger notices when you apply for a job and records it for you: title, compan
 | UI | React 19, TypeScript, hand-written CSS design tokens with light and dark themes |
 | Storage | IndexedDB via Dexie, entirely on the device |
 | Build | Vite with CRXJS; a dependency-free script packs the store zip |
-| Tests | Vitest + jsdom, 330+ tests |
+| Tests | Vitest + jsdom, 380+ tests |
 
 Highlights:
 - **Per-board page readers** that turn each job board's "My applications" page into structured data, plus a general reader for any careers site.
-- **Background sync** that opens boards in a minimised window, reads them and closes it, with timeouts and retry handling.
-- **Matching and de-duplication** so the same job seen on different pages, or imported twice, becomes one application.
+- **Job-ad readers** that keep a description's paragraphs and bullet points, and follow the boards' own page layouts as they change.
+- **Background sync** that opens boards in a minimised window, reads them and closes it, skipping sign-in pages straight away and cleaning up after a browser or extension restart.
+- **Matching and de-duplication** so the same job seen on different pages, or imported twice, becomes one application, even when a board's applications list shows no job IDs.
 - **Status-word mapping** from each board's wording ("Unlikely to progress", "Shortlisted", …) to a common set of stages.
 
 ## Install
