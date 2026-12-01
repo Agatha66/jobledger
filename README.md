@@ -38,7 +38,7 @@ JobLedger notices when you apply for a job and records it for you: title, compan
 ## Screenshots
 
 ![Every job application, in one clear dashboard](images/screenshot-1-dashboard.png)
-![Every detail, one click away](images/screenshot-2-details.png)
+![The job ad, saved for you](images/screenshot-2-details.png)
 ![Your job boards, synced every hour](images/screenshot-3-popup.png)
 ![Easy on the eyes, day or night](images/screenshot-4-dark.png)
 ![Private by design](images/screenshot-5-privacy.png)
